@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Jadejulia Ayunting - BSIT Student and Web Developer">
+  <title>Jadejulia Ayunting | Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background effects -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">JA<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HOME ============ -->
+    <section id="home" class="hero section">
+      <div class="hero-text reveal">
+        <span class="greeting">👋 Hello, I'm</span>
+        <h1>Jadejulia Ayunting</h1>
+        <h2 class="typing-wrapper">
+          <span id="typing"></span><span class="cursor-blink">|</span>
+        </h2>
+        <p class="intro">
+          I am a <strong>2nd Year BSIT student</strong> passionate about building clean,
+          interactive, and user-friendly web applications. Always learning, always building.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code"></i> View Projects</a>
+          <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal delay-1">
+        <div class="image-frame">
+          <img src="jade.jpg" alt="Jadejulia Ayunting"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="image-fallback">JA</div>
+        </div>
+        <div class="float-badge glass">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>BSIT · 2nd Year</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <p class="section-label reveal">01 — About</p>
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Hi! I'm <strong>Jadejulia Ayunting</strong>, a second-year <strong>Bachelor of Science
+            in Information Technology (BSIT)</strong> student who loves turning ideas into interactive,
+            pixel-perfect web experiences.
+          </p>
+          <p>
+            I enjoy building for the web with <strong>HTML, CSS, and JavaScript</strong>, and I am
+            continuously learning new tools to grow into a full stack developer. I believe good code
+            should be clean, readable, and fun to use.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new technologies, practicing problem solving, and
+            improving my design sense.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card glass tilt">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <h4>Education</h4>
+              <p>BSIT · 2nd Year</p>
+            </div>
+            <div class="info-card glass tilt">
+              <i class="fa-solid fa-lightbulb"></i>
+              <h4>Focus</h4>
+              <p>Web Development</p>
+            </div>
+            <div class="info-card glass tilt">
+              <i class="fa-solid fa-rocket"></i>
+              <h4>Goal</h4>
+              <p>Full Stack Developer</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-card glass reveal delay-1">
+          <h3>My Skills</h3>
+
+          <div class="skill">
+            <div class="skill-head"><span>HTML5</span><span>50%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>CSS3</span><span>50%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-level="50"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Git & GitHub</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Problem Solving</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+          </div>
+
+          <h3 style="margin-top:2rem;">Tools & Tech</h3>
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            <span>Responsive Design</span><span>GitHub</span>
+            <span>UI Basics</span><span>Problem Solving</span><span>Teamwork</span>
+            <span>Fast Learner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="section">
+      <p class="section-label reveal">02 — Projects</p>
+      <h2 class="section-title reveal">Featured Project</h2>
+
+      <div class="project-grid">
+        <div class="project-info reveal">
+          <span class="project-badge">FEATURED</span>
+          <h3>Interactive Calculator</h3>
+          <p>
+            A fully functional calculator built with vanilla JavaScript. It supports chained
+            operations, keyboard input, smooth animations, and protection against invalid
+            operations such as division by zero.
+          </p>
+
+          <div class="tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+          </div>
+
+          <ul class="features">
+            <li><i class="fa-solid fa-circle-check"></i> Basic arithmetic: + − × ÷</li>
+            <li><i class="fa-solid fa-circle-check"></i> Keyboard support</li>
+            <li><i class="fa-solid fa-circle-check"></i> Percent and sign toggle</li>
+            <li><i class="fa-solid fa-circle-check"></i> Ripple and shake animations</li>
+            <li><i class="fa-solid fa-circle-check"></i> Division by zero protection</li>
+          </ul>
+
+          <p class="hint">
+            💡 Try your keyboard: <kbd>0-9</kbd> <kbd>+ - * /</kbd> <kbd>Enter</kbd>
+            <kbd>Backspace</kbd> <kbd>Esc</kbd>
+          </p>
+        </div>
+
+        <div class="calc-wrapper reveal delay-1">
+          <div class="calculator" id="calculator">
+            <div class="calc-screen">
+              <div class="calc-history" id="history"></div>
+              <div class="calc-display" id="display">0</div>
+            </div>
+
+            <div class="calc-buttons">
+              <button class="calc-btn fn" data-key="AC">AC</button>
+              <button class="calc-btn fn" data-key="DEL">⌫</button>
+              <button class="calc-btn fn" data-key="%">%</button>
+              <button class="calc-btn op" data-key="/">÷</button>
+
+              <button class="calc-btn" data-key="7">7</button>
+              <button class="calc-btn" data-key="8">8</button>
+              <button class="calc-btn" data-key="9">9</button>
+              <button class="calc-btn op" data-key="*">×</button>
+
+              <button class="calc-btn" data-key="4">4</button>
+              <button class="calc-btn" data-key="5">5</button>
+              <button class="calc-btn" data-key="6">6</button>
+              <button class="calc-btn op" data-key="-">−</button>
+
+              <button class="calc-btn" data-key="1">1</button>
+              <button class="calc-btn" data-key="2">2</button>
+              <button class="calc-btn" data-key="3">3</button>
+              <button class="calc-btn op" data-key="+">+</button>
+
+              <button class="calc-btn fn" data-key="+/-">+/−</button>
+              <button class="calc-btn" data-key="0">0</button>
+              <button class="calc-btn" data-key=".">.</button>
+              <button class="calc-btn eq" data-key="=">=</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="section">
+      <p class="section-label reveal">03 — Contact</p>
+      <h2 class="section-title reveal">Get In Touch</h2>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="contact-card glass tilt">
+            <div class="contact-icon phone"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-info">
+              <h4>Phone</h4>
+              <a href="tel:#home">0969 233 670</a>
+            </div>
+            <button class="icon-btn" data-copy="0969233670" title="Copy number" aria-label="Copy phone number">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+
+          <div class="contact-card glass tilt">
+            <div class="contact-icon email"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-info">
+              <h4>Email</h4>
+              <a href="mailto:jadejulia.ayunting@nmsc.edu.ph">jadejulia.ayunting@nmsc.edu.ph</a>
+            </div>
+            <button class="icon-btn" data-copy="jadejulia.ayunting@nmsc.edu.ph" title="Copy email" aria-label="Copy email">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+
+          <div class="contact-card glass tilt">
+            <div class="contact-icon github"><i class="fa-brands fa-github"></i></div>
+            <div class="contact-info">
+              <h4>GitHub</h4>
+              <a href="https://github.com/jadejulia" target="_blank" rel="noopener">github.com/jadejulia</a>
+            </div>
+            <a class="icon-btn" href="https://github.com/jadejulia2007" target="_blank" rel="noopener" title="Open GitHub" aria-label="Open GitHub">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal delay-1" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Say hello..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Jadejulia Ayunting. Built with <span class="heart">♥</span> using HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script src="calculator.js"></script>
+</body>
+</html>
